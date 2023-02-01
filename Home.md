@@ -1,3 +1,3 @@
-Welcome to the mianguyen1.github.io wiki!
+# # Welcome to the mianguyen1.github.io wiki!
 
-This is one of my school project.
+# This is one of my school project.
